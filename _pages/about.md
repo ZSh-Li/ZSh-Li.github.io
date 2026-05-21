@@ -21,6 +21,7 @@ I am currently a doctoral student at the Department of Biomedical Engineering of
 
 
 # 🔥 News
+- *2026.05.21* &nbsp;🎓🎉 Congratulations to Wong Tjen Kit, Justin, the first Final Year Project student I co-supervised, on his graduation!
 - *2025.05.17* &nbsp;🎉🎉 I receive the offer of admission to the Doctor of Philosophy in Biomedical Engineering programme and NUS research scholarship. 
 
 
