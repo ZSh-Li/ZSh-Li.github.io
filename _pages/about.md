@@ -21,6 +21,8 @@ I am currently a doctoral student at the Department of Biomedical Engineering of
 
 
 # 🔥 News
+- *2026.12.03* &nbsp;📄🎉 Our paper "Conformal droplet robots for directed probing of contrast-agent-blind lumens" (co-first author) is accepted by *Science Advances*.
+- *2026.11.24* &nbsp;📄🎉 Our paper "Modular iontronic robots enable on-demand electrostimulation to accelerate intestinal wound healing" (third author) is accepted by *Nature Communications*.
 - *2026.07.07* &nbsp;📄🎉 Our review article, co-authored with Zhongguo Ren, is accepted by *Advanced Science*. 
 - *2026.06.30* &nbsp;🎓🎉 Congratulations to Wong Tjen Kit, Justin, the first Final Year Project student I co-supervised, on his graduation!
 - *2025.05.17* &nbsp;🎉🎉 I receive the offer of admission to the Doctor of Philosophy in Biomedical Engineering programme and NUS research scholarship, under the guidance of Prof. Mengmeng Sun. 
